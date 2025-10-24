@@ -1,0 +1,14 @@
+{
+  "name": "crm-heart",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "lint": "pnpm --filter web lint",
+    "preview": "pnpm --filter web preview"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}

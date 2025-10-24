@@ -1,0 +1,119 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 1.5rem;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--surface-elevated, #ffffff);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.header p {
+  margin: 0.2rem 0 0;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.helper {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.list,
+.logs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid #dbeafe;
+  background: #f8fafc;
+}
+
+.item h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.item p {
+  margin: 0.1rem 0;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.item dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+}
+
+.item dt {
+  font-size: 0.75rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.item dd {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #0f172a;
+}
+
+.logs li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.logTime {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.logStatus {
+  margin: 0;
+  font-weight: 600;
+  color: #1d4ed8;
+  font-size: 0.85rem;
+}
+
+.logMessage,
+.logRecipient {
+  margin: 0.1rem 0 0;
+  font-size: 0.85rem;
+  color: #1e293b;
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}

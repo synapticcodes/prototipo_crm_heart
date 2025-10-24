@@ -1,0 +1,65 @@
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  border: 1px solid var(--outline);
+  border-radius: 1rem;
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  padding: 1rem;
+  max-height: 380px;
+  overflow: hidden;
+}
+
+.title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.helper {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted-foreground);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  overflow-y: auto;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px dashed color-mix(in srgb, var(--outline) 60%, transparent);
+}
+
+.item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.time {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.direction {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--primary) 60%, transparent);
+}
+
+.message {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}

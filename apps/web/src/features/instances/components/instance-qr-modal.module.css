@@ -1,0 +1,57 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65);
+  display: grid;
+  place-items: center;
+  z-index: 150;
+  padding: 2rem;
+}
+
+.modal {
+  width: min(360px, 100%);
+  background: var(--surface);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: center;
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.3);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.closeButton {
+  border: none;
+  background: transparent;
+  color: var(--muted-foreground);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.qrImage {
+  width: 240px;
+  height: 240px;
+  object-fit: contain;
+  border-radius: 1rem;
+  border: 1px solid color-mix(in srgb, var(--outline) 60%, transparent);
+}
+
+.message {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted-foreground);
+  text-align: center;
+}
